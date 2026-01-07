@@ -1,0 +1,217 @@
+============================================================
+🎮 ROCK-PAPER-SCISSORS-PLUS 🎮
+============================================================
+Best of 3 rounds. Moves: rock, paper, scissors, bomb.
+Bomb beats all but can only be used ONCE per game.
+Standard rules: rock>scissors, scissors>paper, paper>rock.
+Invalid input wastes your round. Let's play!
+============================================================
+
+
+============================================================
+ROUND 1/3
+============================================================
+💣 Your bomb is available!
+
+Your move (rock/paper/scissors/bomb): rock
+
+--- Round 1 Result ---
+Your move: rock
+Bot's move: scissors
+Winner: user
+Explanation: Rock crushes scissors!
+Score - You: 1 | Bot: 0
+
+[Structured Output]: {
+  "round_number": 1,
+  "user_move": "rock",
+  "bot_move": "scissors",
+  "winner": "user",
+  "explanation": "Rock crushes scissors!",
+  "scores": {
+    "user": 1,
+    "bot": 0
+  }
+}
+----------------------------------------
+
+============================================================
+ROUND 2/3
+============================================================
+💣 Your bomb is available!
+
+Your move (rock/paper/scissors/bomb): bomb
+
+--- Round 2 Result ---
+Your move: bomb
+Bot's move: paper
+Winner: user
+Explanation: Bomb destroys paper!
+Score - You: 2 | Bot: 0
+
+[Structured Output]: {
+  "round_number": 2,
+  "user_move": "bomb",
+  "bot_move": "paper",
+  "winner": "user",
+  "explanation": "Bomb destroys paper!",
+  "scores": {
+    "user": 2,
+    "bot": 0
+  }
+}
+----------------------------------------
+
+============================================================
+ROUND 3/3
+============================================================
+⚠️  Your bomb has been used.
+
+Your move (rock/paper/scissors/bomb): xyz
+❌ 'xyz' is not a valid move. Use rock, paper, scissors, or bomb.
+
+--- Round 3 Result ---
+Your move: invalid
+Bot's move: rock
+Winner: bot
+Explanation: Invalid move forfeits the round to the bot.
+Score - You: 2 | Bot: 1
+
+[Structured Output]: {
+  "round_number": 3,
+  "user_move": "invalid",
+  "bot_move": "rock",
+  "winner": "bot",
+  "explanation": "Invalid move forfeits the round to the bot.",
+  "scores": {
+    "user": 2,
+    "bot": 1
+  }
+}
+----------------------------------------
+
+============================================================
+🏁 GAME OVER 🏁
+============================================================
+Final Score - You: 2 | Bot: 1
+🎉 YOU WIN! 🎉
+============================================================
+
+
+============================================================
+SAMPLE RUN 2: Bot Wins with Bomb
+============================================================
+
+============================================================
+🎮 ROCK-PAPER-SCISSORS-PLUS 🎮
+============================================================
+Best of 3 rounds. Moves: rock, paper, scissors, bomb.
+Bomb beats all but can only be used ONCE per game.
+Standard rules: rock>scissors, scissors>paper, paper>rock.
+Invalid input wastes your round. Let's play!
+============================================================
+
+
+============================================================
+ROUND 1/3
+============================================================
+💣 Your bomb is available!
+
+Your move (rock/paper/scissors/bomb): paper
+
+--- Round 1 Result ---
+Your move: paper
+Bot's move: bomb
+Winner: bot
+Explanation: Bot's bomb destroys your paper!
+Score - You: 0 | Bot: 1
+
+[Structured Output]: {
+  "round_number": 1,
+  "user_move": "paper",
+  "bot_move": "bomb",
+  "winner": "bot",
+  "explanation": "Bot's bomb destroys your paper!",
+  "scores": {
+    "user": 0,
+    "bot": 1
+  }
+}
+----------------------------------------
+
+============================================================
+ROUND 2/3
+============================================================
+💣 Your bomb is available!
+
+Your move (rock/paper/scissors/bomb): scissors
+
+--- Round 2 Result ---
+Your move: scissors
+Bot's move: rock
+Winner: bot
+Explanation: Rock crushes scissors!
+Score - You: 0 | Bot: 2
+
+[Structured Output]: {
+  "round_number": 2,
+  "user_move": "scissors",
+  "bot_move": "rock",
+  "winner": "bot",
+  "explanation": "Rock crushes scissors!",
+  "scores": {
+    "user": 0,
+    "bot": 2
+  }
+}
+----------------------------------------
+
+============================================================
+ROUND 3/3
+============================================================
+💣 Your bomb is available!
+
+Your move (rock/paper/scissors/bomb): bomb
+
+--- Round 3 Result ---
+Your move: bomb
+Bot's move: scissors
+Winner: user
+Explanation: Bomb destroys scissors!
+Score - You: 1 | Bot: 2
+
+[Structured Output]: {
+  "round_number": 3,
+  "user_move": "bomb",
+  "bot_move": "scissors",
+  "winner": "user",
+  "explanation": "Bomb destroys scissors!",
+  "scores": {
+    "user": 1,
+    "bot": 2
+  }
+}
+----------------------------------------
+
+============================================================
+🏁 GAME OVER 🏁
+============================================================
+Final Score - You: 1 | Bot: 2
+🤖 BOT WINS! 🤖
+============================================================
+
+
+============================================================
+KEY BEHAVIORS DEMONSTRATED
+============================================================
+
+✅ Rules displayed in 5 lines at game start
+✅ Valid moves: rock, paper, scissors, bomb
+✅ Bomb usage: Each player can use bomb once per game
+✅ Bomb constraint enforcement: "Your bomb has been used" warning
+✅ Invalid input handling: "xyz" treated as forfeited round (bot wins)
+✅ Round counter: Exactly 3 rounds played, game ends automatically
+✅ Structured JSON output: Every round includes complete data
+✅ Human-readable summaries: Clear explanations for each outcome
+✅ Final result: Winner determined by score comparison
+✅ State persistence: Scores, bomb usage, round history tracked
